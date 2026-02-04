@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+
+    
+
+
+<!-- <i class="fa-solid fa-list"></i> -->
+</head>
+<body>
+    
+
+        <h1 style="margin-left: 550px;">To-Do List</h1>
+
+    <div class="container">
+
+
+
+
+
+    <label for="name">Enter Your name
+  <input type="text" id="name">
+  <span id="error-name" class="error"></span>
+</label>
+
+<label for="email">Email
+  <input type="email" id="email">
+  <!-- <span class="error"></span> -->
+   <span id="error-email" class="error"></span>
+</label>
+
+<label for="pass">Password
+  <input type="password" id="pass">
+  <span class="error"></span>
+  <span id="error-pass" class="error"></span>
+</label>
+
+<label for="gender">Gender:
+  <input type="radio" name="gender" value="Male"> Male
+  <input type="radio" name="gender" value="Female"> Female
+  <span id="error-gender" class="error"></span>
+</label>
+
+<label for="interest">Interests:
+  <input type="checkbox" name="interest" value="Sports"> Sports
+  <input type="checkbox" name="interest" value="Writing"> Writing
+  <input type="checkbox" name="interest" value="Reading"> Reading
+  <span id="error-interest" class="error"></span>
+</label>
+
+<label for="city">City:
+  <select id="city">
+    <option value="">select city</option>
+    <option value="Mumbai">Mumbai</option>
+    <option value="Surat">Surat</option>
+    <option value="Pune">Pune</option>
+  </select>
+<span id="error-city" class="error"></span>
+</label>
+
+
+
+    <button id="submit" onclick="addData()">ADD</button>
+
+    <h2  >LIST</h2>
+
+
+
+    </div>
+
+
+     <table id="myTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Password</th>
+
+        <th>Gender</th>
+        <th>City</th>
+        <th>Hobby</th>
+        <th>Update</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody>
+     
+    </tbody>
+  </table>
+    
+
+
+  <!-- <div id="myModal" class="modal">
+  <div class="modal-content">
+    <p id="modalText"></p>
+    <div id="modalButtons"></div>
+  </div>
+</div> -->
+
+
+
+  
+</body>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+ <script src="script.js"></script>
+</html>

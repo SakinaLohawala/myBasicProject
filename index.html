@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>SIGNUP PAGE</h1>
+  <form>
+     <div class="container">
+        <p>Username</p>
+         <input type="text" placeholder="Enter username">
+        <p>Email</p>
+        <input type="email" placeholder="Enter Email">
+        <p>Password</p>
+        <input type="password" placeholder="Enter password" maxlength="8"  required>
+        <p>Phone No.</p>
+        <input type="tel" placeholder="Enter phone no." pattern="[0-9] {10}" required>
+        <br>
+    <label>Date of Birth:</label>
+    <input type="date" ><br>
+
+    <label>Age:</label>
+    <input type="number" placeholder="Enter your age" min="1"><br>
+
+    <label>Upload Photo:</label>
+    <input type="file" accept="image/*"><br>
+
+    <label>Favorite Color:</label>
+    <input type="color"><br>
+
+    <label>Website:</label>
+    <input type="url"><br>
+
+    <label>Search Hobby:</label>
+    <input type="search"><br>
+
+    <label>Choose a Range:</label>
+    <input type="range" min="0" max="100">
+    <br>
+    <div class="radio">
+      <label>Gender:</label>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+     <br><hr>
+
+    <label>Interests:</label>
+    <input type="checkbox"> Sports
+    <input type="checkbox"> Music
+    <input type="checkbox"> Reading 
+    <br><hr>
+    <label>Country:</label>
+    <select>
+      <option>India</option>
+      <option>USA</option>
+      <option>UK</option>
+      <option>Other</option>
+    </select>
+    <br>
+    </div>
+
+    <label>Time</label>
+  <input type="time">
+   
+    <label>About Yourself:</label>
+    <textarea rows="4"></textarea><br>
+
+    
+       <button id="sig-btn">Signup</button>
+       <p>Or</p>
+       <p>Already have an account?<a href="login.html" class="log">Login</a></p>
+    </div>
+  </form>
+    
+</body>
+</html>

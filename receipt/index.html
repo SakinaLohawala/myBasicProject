@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+            <h1>ABC Institute</h1>
+        <h4>Pipliyahana Indore(M.P).ph.88152-10960</h4>
+        <p>Receipt</p>
+        <div class="date">
+        <label>Date:-</label>
+        <input type="date" id="date" placeholder="">
+        </div>
+        <div class="name">
+        <label>Name Of Student :-</label>
+        <input type="text" id="student" placeholder="">
+        </div>
+        <table>
+        <tr>
+            <th>COURCES OFFERED BY INSTITUTE</th>
+            <th>COURCES FEES</th>
+        </tr>
+        <tr>
+            <td>Cources</td>
+            <td>
+                <select class="cources">
+                    <option>select course</option>
+                    <option>JAVA</option>
+                    <option>C++</option>
+                    <option>Python</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Pay Fees</td>
+            <td class="feescol" ><input type="number"class="fees" placeholder="Enter Amount"> <button class="discountBtn" onclick="discount()">Apply Discount</button></td>
+        </tr>
+        <tr>
+            <td>GST Include
+                 <select id="gst" onclick="gst()">
+                <option value="gst">GST%</option>
+                <option value="5">5%</option>
+                <option value="10">10%</option>
+                <option value="20">20%</option>
+            </select></td>
+            <td ><input type="text" class="gst" placeholder=""></td>
+        </tr>
+
+        <tr>
+            <td>CGST(%)</td>
+            <td ><input type="text" class="cgst" placeholder=""></td>
+        </tr>
+
+        <tr>
+            <td>SGST(%)</td>
+            <td ><input type="text"  class="sgst" placeholder=""></td>
+        </tr>
+
+        <tr>
+            <td>Total Fees Including Taxes</td>
+            <td><input type="text" class="final" placeholder=""></td>
+        </tr>
+
+        </table>
+       
+        <button class="printBtn" onclick="window.print()">Print Receipt</button>
+    </div>
+
+    <div class="div">
+        <h2 class="dis">
+          Discount
+        </h2>
+        <h2 class="total">
+            Total fees
+        </h2>
+        <h2 class="amount">
+             Total amount
+        </h2>
+        <h2 class="remain">
+            Remaining fees
+        </h2>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home loan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+      <h1>Home Loan EMI Calculator</h1>
+
+      <label>Loan amount(₹) :</label>
+      <input type="text" id="amount">
+      <span id="error"></span>
+
+      <label>Annual interest rate(%) :</label>
+      <input type="text" id="interest">
+      <span id="error"></span>
+
+      <label>Tenure (in years) :</label>
+      <input type="text" id="tenure">
+      <span id="error"></span>
+          <br>
+      <button id="btn" disabled>Calculate EMI</button>
+    </div>
+     <div class="container2">
+        <p id="finalamount"></p>
+        <p id="finalinterest"></p>
+        <p id="finalmonth"></p>
+        <p id="finalemi"></p>
+        <p id="totalinterest"></p>
+        <p id="totalamount"></p>
+     </div>
+
+
+     <table id="myTable">
+        <thead>
+            <tr>
+                <th>Month</th>
+                <th>EMI</th>
+                <th>Principle</th>
+                <th>Interest</th>
+                <th>Balance</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+     </table>
+
+     <button id="print">Print</button>
+    <script src="app.js"></script>
+</body>
+</html>

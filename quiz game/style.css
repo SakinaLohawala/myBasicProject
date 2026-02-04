@@ -1,0 +1,116 @@
+.container2{
+    display: none;
+    text-align: center;
+    align-items: center;
+    margin-top: 200px;
+    font-size: 50px;
+}
+.container2 button{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: hotpink;
+    color: navy;
+    border: none;
+    border-radius: 5px;
+}
+
+.div{
+    display: none;
+    text-align: center;
+}
+
+#btnNext{
+    display: none;
+    margin-left: 400px;
+    margin-top: 100px;
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    background-color: hotpink;
+    color: navy;
+    box-shadow: 2px 2px 10px rgb(238, 26, 132);
+    border: none;
+    border-radius: 5px;
+}
+
+
+.timeout{
+    display: none;
+    text-align: center;
+    font-size: 20px;
+}
+.timeout button{
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    background-color: hotpink;
+    color: navy;
+    box-shadow: 2px 2px 10px rgb(238, 26, 132);
+    border: none;
+    border-radius: 5px;
+}
+.container2 button:active{
+    box-shadow: 2px 2px 10px rgb(238, 26, 132);
+}
+
+#countdown{
+    display: none;
+    font-size: 30px;
+}
+
+.container1{
+    height: 450px;
+    width: 1050px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+body{
+    background-color: rgb(252, 239, 247);
+    color: navy;
+}
+#start{
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    font-weight: 700;
+    background-color: hotpink;
+    color: navy;
+    box-shadow: 2px 2px 10px rgb(238, 26, 132);
+    border: none;
+    border-radius: 5px;
+}
+
+#instruct{
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: hotpink;
+    color: navy;
+    box-shadow: 2px 2px 10px rgb(238, 26, 132);
+    border: none;
+    border-radius: 5px;
+}
+#instruct:active{
+     box-shadow: 4px 4px 15px rgb(238, 26, 132); 
+}
+
+.container4{
+    display: flex;
+
+}
+
+#msg{
+    width: 420px;
+    margin-left: 40px;
+    margin-top: -10px;
+    box-shadow: 2px 2px 10px navy;
+    text-align: center;
+}

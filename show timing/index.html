@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countdown + Clock</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style></style>
+  </head>
+  <body>
+  <body>
+
+  
+<div class="bulb-border">
+    <div class="bulb-row top">
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      
+    </div>
+    <div class="bulb-row bottom">
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      
+    </div>
+    <div class="bulb-column left">
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+     
+    </div>
+    <div class="bulb-column right">
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" />
+      <img src="bulb.jpg" /> 
+    </div>
+  </div> 
+
+
+
+    <div class="tube">
+      <div class="page">
+        
+
+        <div id="clock"></div>
+
+        <div id="greeting"></div>
+
+        <img id="dayImage" src="" alt="Day Image" />
+
+       
+      </div>
+      
+
+      <div class="container1">
+        
+       
+    <div class="field">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter Your name"/>
+      <span class="error-message" id="nameError">Please enter your name</span>
+    </div>
+
+    <!-- Age -->
+    <div class="field">
+      <label for="age">Age</label>
+      <input type="number" id="age" placeholder="Enter Your age"/>
+      <span class="error-message" id="ageError">Please enter your age</span>
+    </div>
+
+    <!-- Email -->
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter Your email"/>
+      <span class="error-message" id="emailError">Please enter a valid email</span>
+    </div>
+
+    <!-- Password -->
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" class="pass" placeholder="Enter Your password"/>
+      <button id="eyeBtn"><i class="fa-solid fa-eye-slash"></i></button>
+      <span class="error-message" id="passwordError" >Please enter a valid password</span>
+    </div>
+
+    <!-- Mobile -->
+    <div class="field">
+      <label for="mobile">Mobile Number</label>
+      <input type="number" id="mobile" placeholder="Enter Your mobile number"/>
+      <span class="error-message" id="mobileError">Please enter your mobile number</span>
+
+    </div>
+
+    <!-- Date of Birth -->
+    <div class="field">
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob"/>
+      <span class="error-message" id="dobError">Please select your DOB</span>
+    </div>
+
+    <!-- Time of Birth -->
+    <div class="field">
+      <label for="tob">Time of Birth</label>
+      <input type="time" id="tob"/>
+      <span class="error-message" id="tobError">Please select your TOB</span>
+    </div>
+
+    <!-- dropdown -->
+     <div class="field">
+        <label for="city">Select your city</label>
+        <select  id="city">
+        <option>Select city</option>
+        <option>Mumbai</option>
+        <option>Dehli</option>
+        <option>Indore</option>
+        </select>
+        <span class="error-message" id="cityError">Please select your city</span>
+     </div>
+
+     <!-- textarea -->
+      <div class="field">
+        <label for="comment">Give comments</label>
+        <textarea id="comment" placeholder="Give comments" rows="1"></textarea>
+        <span class="error-message" id="commentError">Please enter some comment</span>
+      </div>
+
+    <!-- Captcha -->
+    <div class="field" >
+      <label for="captcha">Enter Captcha</label>
+      <input type="text" id="captcha" placeholder="Enter Captcha"/>
+      <span class="error-message" id="captchaError">Please enter the captcha</span>
+      <div id="captchaBox" style="width: 200px; display: flex; flex-direction: row; font-size: large; border-radius: 5px; padding-left: 2px; ">
+        <span id="captchaText"></span>
+        <button id="reloadBtn" onclick="generateCaptcha()" style="font-size: large;">🔄</button>
+      </div>
+    </div>
+
+    <!-- Gender -->
+
+
+  
+  
+
+    <!-- Submit Button -->
+     <button id="submit" style="margin-left: 90px; margin-top: -10px;">Submit</button>
+
+     
+     
+     
+      </div> 
+     
+      <div class="gender">
+
+<div id="email">
+
+
+</div>
+<div id="emailMessage">
+
+</div>
+
+      <div id="countdown">Remaining Time:5:00</div><br><br><br>  
+      <div class="passs">
+
+
+        
+  <h2 class="pass-valid">Password Validation</h2>
+  <p id="lenght">at least 6 charatcer</p>
+  <p id="uppercase">at least 1 upper char</p>
+  <p id="lowercase">at least 1 lower char</p>
+  <p id="number">at least 1 number digit</p>
+  <p id="special">at least 1 special char</p>
+  <p id="strong"></p>
+</div>
+
+<div class="interests">
+        <label>Gender:</label>
+        <div>
+          <input type="radio" name="gender" /> Male
+          <input type="radio" name="gender" /> Female
+        </div>
+         <!-- <span class="error-message" id="genderError" style="color: red; display: none;">
+    Please select gender
+  </span> -->
+
+
+        
+
+        <label>Interests:</label>
+        <div>
+          <input type="checkbox" name="interest" /> Sports <input type="checkbox" /> Music
+          <input type="checkbox" name="interest"/> Reading <input type="checkbox" /> Dance
+        </div>
+</div>
+
+      </div>
+
+
+      
+      
+  
+
+
+
+    </div>
+  </body>
+  <script src="app2.js"></script>
+</html>

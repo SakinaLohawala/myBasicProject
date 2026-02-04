@@ -1,0 +1,115 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.container{
+    width: 500px;
+    height: 600px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(159, 147, 212);
+}
+
+p{
+    border: 1px solid black;
+    width: 498px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.date{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    width: 497px;
+    font-size: 30px;
+}
+.date input{
+    width: 150px;
+    height: 30px;
+    font-size: 17px;
+}
+
+.name{
+    font-size: 25px;
+    display: flex;
+}
+
+.name input{
+    width: 280px;
+    height: 30px;
+}
+
+table{
+    border: 1px solid black;
+    width: 498px;
+    height: 100px;
+}
+td{
+    border: 1px solid black;
+}
+h4{
+    margin-top: -15px;
+}
+table input{
+    width: 200px;
+}
+.cources{
+    width: 205px;
+}
+
+button{
+    width: 70px;
+    height: 30px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.div{
+    margin-top: 350px;
+    margin-left: 10px;
+    width: 300px;
+    height: 250px;
+    display: none;
+    border: 1px solid black;
+    text-align: center;
+}
+
+@media print{
+    .div{
+        display: none !important;
+    }
+    button{
+        display: none;
+
+    }
+    #gst{
+        display: none !important;
+    }
+    .discountBtn{
+        display: none !important;
+    }
+    .printBtn{
+        display: none !important;
+    }
+}
+
+.discountBtn{
+    display: none;
+}
+
+.feescol{
+    display: flex;
+    
+}
+#gst{
+    display: none;
+}
+.printBtn{
+    display: none;
+}

@@ -1,0 +1,150 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7f9;
+  color: #333;
+  padding: 20px;
+}
+
+/* Container for inputs */
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+input[type="text"]:focus {
+  border-color: #cae4f5;
+  outline: none;
+}
+
+/* Error message style */
+#error {
+  color: red;
+  font-size: 13px;
+  display: block;
+}
+
+/* Calculate button */
+button#btn {
+  width: 100%;
+  background-color: #7e96a7;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: not-allowed;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+button#btn:enabled {
+  background-color: #2980b9;
+  cursor: pointer;
+}
+
+button#btn:hover:enabled {
+  background-color: #2471a3;
+}
+
+/* Result container */
+.container2 {
+  max-width: 700px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: none;
+}
+
+.container2 p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* EMI Table */
+#myTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 14px;
+  background-color: #fff;
+  display: none;
+}
+
+#myTable thead {
+  background-color: #3498db;
+  color: white;
+}
+
+#myTable th, #myTable td {
+  padding: 12px 15px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+#myTable tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Print button */
+#print {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #7caedd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#print:hover {
+  background-color: #0b55f5;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container, .container2 {
+    padding: 20px;
+    margin: 10px;
+  }
+
+  #myTable th, #myTable td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

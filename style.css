@@ -1,0 +1,123 @@
+*{
+     font-family: sans-serif; 
+}
+body{
+    background-color: rgba(2, 94, 63, 0.829);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.container{
+    background-color: white;
+    height: 1500px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+    border: 2px solid  white;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px rgb(189, 138, 9);
+    padding-left: 15px;
+     color: rgb(189, 138, 9);
+}
+
+p{
+    margin-bottom: 5px;
+}
+button{
+    height: 25px;
+    width: 100px;
+    margin-top: 15px;
+    background-color: rgb(189, 138, 9);
+    border: none;
+    border-radius: 20px;
+
+}
+
+input{
+    width: 250px;
+    height: 25px;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.log{
+    color: rgb(189, 138, 9);
+}
+
+a{
+    text-decoration: none;
+     color: black;
+}
+.or{
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+h1{
+    color:rgb(189, 138, 9);
+}
+
+input:hover {
+    box-shadow: 2px 2px 10px grey;
+}
+
+button:hover{
+    box-shadow: 2px 2px 10px rgb(189, 138, 9);
+}
+button:active{
+    background-color: white;
+}
+.radio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 400px;
+}
+
+.radio label{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label{
+    display: block;
+    text-align: start;
+    margin-top: 25px;
+}
+
+
+.log-container{
+     background-color: white;
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+    border: 2px solid  white;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px rgb(189, 138, 9);
+    padding-left: 15px;
+    color: rgb(189, 138, 9);
+}
+
+.change-container{
+     background-color: white;
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+    border: 2px solid  white;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px rgb(189, 138, 9);
+    padding-left: 15px;
+     color: rgb(189, 138, 9);
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Over</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    h1 {
+      color: #b71c1c;
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+    }
+
+    #countdown {
+      font-size: 18px;
+      color: #d32f2f;
+      margin-bottom: 20px;
+      display: none; /* hidden until button clicked */
+    }
+
+    button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      background-color: #7fbdda;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #6070b4;
+    }
+  </style>
+</head>
+<body>
+  <h1>⏰ Time Over! Click on below button to submit the form again</h1>
+  <p id="countdown">Redirecting in 15 seconds...</p>
+  <button id="goBackBtn">Go back</button>
+
+  <script>
+    const btn = document.getElementById("goBackBtn");
+    const countdownEl = document.getElementById("countdown");
+
+    btn.addEventListener("click", () => {
+      let timeLeft = 15;
+      countdownEl.style.display = "block";
+      countdownEl.textContent = `Going back in ${timeLeft} seconds...`;
+
+      let timer = setInterval(() => {
+        timeLeft--;
+        countdownEl.textContent = `Going back in ${timeLeft} seconds...`;
+
+        if (timeLeft <= 0) {
+          clearInterval(timer);
+          window.location.href = "index.html"; // Redirect after 10 sec
+        }
+      }, 1000);
+
+      btn.disabled = true; // prevent multiple clicks
+    });
+  </script>
+</body>
+</html>

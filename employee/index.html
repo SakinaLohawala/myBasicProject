@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary managment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="container">
+        <div class="container-3">
+            <label>Total CL Days:- &nbsp;&nbsp;
+                <input type="text" id="yescl" class="in" placeholder="" oninput="yesCL()">
+            </label>
+            <label>Employee Total Present Days:- 
+                <input type="text" id="yesPresent" class="in" placeholder="">
+            </label>
+            <label>Employee Total Absent Days:- 
+                <input type="text" id="yesAbsent" class="in" placeholder="">
+            </label>
+            <label>Addition to Salary</label>
+            <input type="number" id="hr" placeholder="H.R%">
+            <input id="hrRes" placeholder="H.R Amt" disabled>
+            <input type="number" id="travel" placeholder="Travel%">
+            <input id="travelRes" placeholder="Travel Amt" disabled>
+            <input type="number" id="sd" placeholder="S.D%">
+            <input id="sdRes" placeholder="S.D Amt" disabled>
+            <input type="number" id="mb" placeholder="M.B%">
+            <input id="mbRes" placeholder="M.B Amt" disabled>
+            <input type="number" id="food" placeholder="Food%">
+            <input id="foodRes" placeholder="Food Amt" disabled>
+
+        </div>
+        
+        <div class="container-1">
+        <label for="year">Year:
+            <input type="text" placeholder="" id="year" class="in" maxlength="4" oninput="validYear()">
+            <p id="yearStatus" style="color:red">Please Enter between 2000 to 2025 year.</p>
+        </label>
+        <label>Select months:
+        <select id="month" onclick="selectValid()">
+            <option value="select">Select months</option>
+            <option value="1">Jan</option>
+            <option value="2">Feb</option>
+            <option value="3">Mar</option>
+            <option value="4">April</option>
+            <option value="5">May</option>
+            <option value="6">June</option>
+            <option value="7">July</option>
+            <option value="8">Agst</option>
+            <option value="9">Sep</option>
+            <option value="10">Oct</option>
+            <option value="11">Nav</option>
+            <option value="12">Dec</option>
+        </select>
+        <p id="monthStatus"></p>
+        </label>
+        <label for="monthDays">Total days in month:
+            <input type="text" id="monthDays" class="in" oninput="selectValid()">
+        </label>
+        <label for="perDay">Employee per day salary:
+            <input type="text" id="perDay" class="in"  oninput="checkPerDay()">
+            <p style="color:red" id="perDayValid">Please enter atleast 4 digit</p>
+        </label>
+         <label for="present">Employee Present Days:
+            <input type="text" id="present" class="in" oninput="presentValid()">
+        </label>
+        <label for="absent">Employee Absent Days:
+            <input type="text" id="absent" class="in">
+        </label>
+
+        <label for="cl">Allow CL:- 
+            <input type="radio" name="cl" id="yes" disabled>Yes
+            <input type="radio" name="cl" id="no" disabled>No
+            </label>
+       
+
+        <label for="basic">Employee Basic Salary:
+            <input type="text" id="basic" class="in">
+        </label>
+
+        <label>Additional Salary Amount
+            <input type="text" placeholder="Final amount" id="final" class="in"> 
+        </label>
+
+        <label>Employee Total Salary 
+            <input type="text" id="total" placeholder="Employee Total Salary" class="in">
+        </label>
+        </div>
+           <div class="container-2">
+            <label>Addition to Salary</label>
+            <input type="number" id="hr2" placeholder="H.R%">
+            <input id="hrRes2" placeholder="H.R Amt" disabled>
+            <input type="number" id="travel2" placeholder="Travel%">
+            <input id="travelRes2" placeholder="Travel Amt" disabled>
+            <input type="number" id="sd2" placeholder="S.D%">
+            <input id="sdRes2" placeholder="S.D Amt" disabled>
+            <input type="number" id="mb2" placeholder="M.B%">
+            <input id="mbRes2" placeholder="M.B Amt" disabled>
+            <input type="number" id="food2" placeholder="Food%">
+            <input id="foodRes2" placeholder="Food Amt" disabled>
+        </div>
+        
+        
+
+
+     </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

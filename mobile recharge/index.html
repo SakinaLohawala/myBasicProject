@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Recharge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+     <div class="container1">
+        <label>Customer Name:-</label>
+        <input type="text" id="name">
+
+        <label>Mobile No.:-</label>
+        <input type="text" id="number" disabled>
+        <span id="error-msg"></span>
+
+
+        <label>Recharge plan:-</label>
+        <select id="recharge" disabled>
+            <option value="select">Select option</option>
+            <option value="299">299-28Days</option>
+            <option value="599">599-64Days</option>
+            <option value="799">799-84Days</option>
+            <option value="999">999-100Days</option>
+        </select>
+
+        <label>Total Amount With 18% GST:-</label>
+        <input type="text" id="gst" disabled>
+
+        <button id="btn1">Payment Mode</button>
+     </div>
+      <div class="container2">
+
+        <div class="box1">
+            <p id="payno"></p>
+        <p>SIM Name:-Jio</p>
+        <p id="payamount"></p>
+        <label>Payment Mode:-</label>
+        <select id="mode">
+            <option value="select">Select mode</option>
+            <option value="Cash">Cash</option>
+            <option value="UPI">UPI</option>
+            <option value="Credit">Credit</option>
+            <option value="Debit">Debit</option>
+            <option value="Netbanking">Netbanking</option>
+        </select>
+
+        <button disabled id="btn2">Payment</button>
+        </div>
+
+         <div class="container3">
+        <label>Enter valid UPI ID</label>
+        <input type="text" id="upiid">
+        <span id="upierror"></span>
+
+        <p>For Example :- 9965478909@ybl</p>
+        <p>For Example :- abc.xyz@oksbi</p>
+        <p>For Example :- Abc_213@bank</p>
+        <button disabled id="upibutton">Pay</button>
+      </div>
+
+
+      <div class="container4">
+        <label>Enter credit card number</label>
+        <input type="number" id="creditno">
+        <span id="crediterror"></span>
+
+        <p>For Example :- 2345 6789 5432 5678</p>
+        <p>For Example :- 8765 6543 7654 8976</p>
+        <p>For Example :- 7654 2331 4322 3455</p>
+        <button disabled id="creditbutton">Pay</button>
+      </div>
+
+
+      <div class="container5">
+        <label>Enter debit card number</label>
+        <input type="number" id="debitno">
+        <span id="debiterror"></span>
+
+        <p>For Example :- 2345 6789 5976 5678</p>
+        <p>For Example :- 9877 2311 7654 8976</p>
+        <p>For Example :- 9633 2331 4322 3098</p>
+        <button disabled id="debitbutton">Pay</button>
+      </div>
+
+      <div class="container6">
+        <label>Select Back:-</label>
+        <select id="bank">
+            <option value="select">Select Bank</option>
+            <option value="SBI">SBI</option>
+            <option value="BOI">BOI</option>
+            <option value="HDFC">HDFC</option>
+            <option value="ICICI">ICICI</option>
+            <option value="PNB">PNB</option>
+            <option value="AXIS">AXIS</option>
+            <option value="IDBI">IDBI</option>
+            <option value="BOB">BOB</option>
+        </select>
+
+        <button id="netbutton" disabled>Pay</button>
+      </div>
+      </div>
+ </div>
+     
+
+      <div class="container7" id="container7">
+        <h2 style="align-items: center;">Summary</h2>
+        <h3 >Reacharge Successful</h3>
+        <p >Customer Name : <span id="customer"></span></p>
+        <p >Mobile No : <span id="mobile1"></span></p>
+        <p >Recharge Plan name : <span id="recharge1"></span></p>
+        <p >Total Amount Pay : <span id="total"></span></p>
+        <p >Benefit  : <span id="benefit"></span></p>
+        <p >Validity : <span id="validity"></span></p>
+        <p >Recharge Date : <span id="date"></span></p>
+        <p >Recharge Time : <span id="time"></span></p>
+        <p >Expiry Date : <span id="expiryDate"></span></p>
+        <p >Expiry Time : <span id="expiryTime"></span></p>
+        <p> <span id="upiid1"></span></p>
+        <p >Payment Mode : <span id="payment6"></span></p>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

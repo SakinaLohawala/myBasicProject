@@ -1,0 +1,258 @@
+body{
+  background-color: #bdba90;
+}
+.tube{
+  
+  display:flex;
+  flex-direction: row;
+ 
+  margin-top: 20px;
+  /* ...... */
+
+}
+
+.container1 {
+  /* margin-top: 30px; */
+  margin-left: 70px;
+  display: grid;
+  grid-template-columns: 150px 250px; 
+
+  gap: 10px 10px; 
+  align-items: center;
+  margin: 40px;
+}
+
+.container1 label {
+  text-align: right; 
+
+  display: flex;
+  justify-content:flex-start
+ 
+}
+
+
+.field {
+  display: contents; }
+
+.field .error-message {
+  grid-column: 2 / 3;   
+  color: red;
+  font-size: 12px;
+  margin-top: -5px;
+  display: none;
+}
+
+
+.container1 input {
+  padding: 4px;
+  border: 1px solid #424141;
+  border-radius: 4px;
+}
+
+#submit{
+  height:30px;
+  width:80px;
+  border-radius: 5px;
+  margin-top: 20px;
+  
+}
+
+.gender{
+  margin-top: 140px;
+  margin-left: 50px;
+  display: flex;
+  flex-direction: column;
+  gap:15px;
+
+  
+}
+
+.passs{
+  border: 2px solid black;
+  box-shadow: #636363;
+  padding: 15px;
+  margin-top: -50px;
+}
+.interests{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap:15px;
+}
+/* .pass{
+  margin-right:200px;
+  margin-top: 50px;
+} */
+
+
+
+
+
+
+
+
+
+
+.bulb-border {
+  position: fixed; /* stay on screen edges */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* lets user interact with form */
+  
+  z-index: 9999;
+ 
+}
+
+.bulb-row {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  position: absolute;
+}
+
+.bulb-row.top { top: 0; }
+.bulb-row.bottom { bottom: 0; }
+
+.bulb-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 100%;
+  position: absolute;
+}
+
+.bulb-column.left { left: 0; }
+.bulb-column.right { right: 0; }
+
+.bulb-row img,
+.bulb-column img {
+  width: 50px;
+  height: 50px;
+  opacity: 0.2;
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%,49% {opacity: 0.2;}
+  50%,100% {opacity:1; }    /* ON */
+  }
+
+
+
+
+.page{
+    /* border: 5px solid black; */
+    padding:100px;
+}
+    body {
+      font-family: Arial, sans-serif;
+      /* background: #99a2c7; */
+     /* display: flex;
+     justify-content: center; */
+      padding: 20px;
+      /* margin-left:200px; */
+      /* margin-top:150px; */
+    
+      
+    }
+   
+    #clock {
+      font-size: 28px;
+      margin-top: 10px;
+      color: green;
+    }
+    #greeting {
+      font-size: 24px;
+      margin-top: 10px;
+      color: rgb(255, 98, 0);
+      font-weight: bold;
+    }
+    #dayImage {
+      margin-top: 15px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.4);
+    }
+
+    .time-over{
+        text-align: center;
+        font-size: 50px;
+        /* background-color: rgb(188, 181, 181); */
+
+    }
+
+
+
+
+
+      #captchaBox {
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 20px;
+      font-weight: bold;
+      background: #f0f0f0;
+      border: 2px solid #333;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+    }
+
+
+      /* #reloadBtn {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 10px;
+    } */
+
+
+    #captchaBox {
+  width: 120px;                  /* make box wider to fit text + button */
+  display: flex;
+  align-items: center;           /* vertically center items */
+  justify-content: space-between;/* push text and button apart */
+  border: 1px solid #ccc;        /* optional: visible box */
+  border-radius: 5px;
+  padding: 2px 5px;
+  font-size: small;
+}
+
+#captchaText {
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-top: 5px;           /* looks more like captcha */
+}
+
+#reloadBtn {
+  width: 22px;                   /* fixed size */
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;                /* size of emoji */
+  padding: 0;
+}
+
+ #countdown {
+      font-size: 20px;
+      color: red;
+      font-weight: bold;
+      margin-top: -100px;
+      
+    }
+
+
+    #eyeBtn{
+        height: 20px;
+        width: 40px;
+        text-align: center;
+        margin-left: 375px;
+        transform: translateY(-32px);
+        border: none;
+        background: none;
+        color: #636363;
+    }
